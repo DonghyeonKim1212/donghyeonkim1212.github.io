@@ -12,7 +12,7 @@ window.SITE = {
     orcid: "https://orcid.org/0009-0007-8538-7011",
     linkedin: "https://kr.linkedin.com/in/donghyeon-kim-77a016280/ko",
     photo: "assets/profile.webp", // Replace with a preferred public-facing portrait
-    cv: "", // e.g. "assets/CV.pdf" — use a public-facing CV without private details
+    cv: "assets/CV.pdf", // Public CV (personal phone, birthdate and signature removed)
     interests: ["Haptics", "Human–Computer Interaction", "Wearable Interfaces", "XR"],
     bio: [
       "I am a Ph.D. candidate in the Department of AI Convergence at Gwangju Institute of Science and Technology (GIST), advised by Prof. Gunhyuk Park.",
