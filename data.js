@@ -76,13 +76,28 @@ window.SITE = {
       doi: "10.1109/WHC64065.2025.11123361"
     }
   ],
+  projects: [
+    {
+      id: "fintex", name: "FinTex",
+      title: "FinTex: Finger-Mounted Haptic Display for Programmable Virtual Texture Rendering",
+      status: "On-going project",
+      image: "assets/fintex.webp",
+      imageAlt: "FinTex project teaser"
+    }
+  ],
   patents: [
     {
       title: "Methods and Devices for Controlling Haptic Devices",
+      name: "Haptic Device Control",
+      image: "assets/patent-haptic-control.webp",
+      imageAlt: "Patent illustration of a pin array, rack-and-pinion mechanism, and haptic device controller",
       inventors: ["Donghyeon Kim", "Gunhyuk Park"],
       registrations: [{ label: "Korean Patent · Registration No. 10-3036056" }]
     },
     {
+      name: "Force and Complex Vibration Rendering",
+      image: "assets/patent-force-vibration.webp",
+      imageAlt: "Dental handpiece force and vibration data collection, simulator modeling and testing",
       title: "Force and Complex Vibration Rendering System Using a Force Feedback Device and a Wideband Resonance Actuator and Method for Providing Force and Complex Vibration Using the System",
       inventors: ["Gunhyuk Park", "Gyeongdeok Kim", "Donghyeon Kim", "Bongsoo Kim", "Sungho Kim"],
       registrations: [
