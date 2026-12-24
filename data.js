@@ -16,6 +16,7 @@ window.SITE = {
     interests: ["Haptics", "Human–Computer Interaction", "Wearable Interfaces", "XR"],
     bio: [
       "I am a Ph.D. candidate in the Department of AI Convergence at Gwangju Institute of Science and Technology (GIST), advised by Prof. Gunhyuk Park.",
+      "My research lies at the intersection of human–computer interaction, haptics, and human perception, with the ultimate goal of enabling **hyper-realistic VR experiences**.",
       "My research focuses on designing haptic interfaces that go beyond conventional vibrotactile feedback to deliver realistic, controllable tactile experiences. I explore how physical skin–surface interactions, programmable texture rendering, and thermal feedback can enrich interaction in virtual and augmented environments."
     ]
   },
@@ -48,7 +49,7 @@ window.SITE = {
       title: "SpinTexture: Exploring Scanning Realism From Concentric to Uni-Directional Slip Feedback Using a Spinning Textured Disk",
       authors: ["Donghyeon Kim", "Gunhyuk Park"],
       venue: "IEEE Transactions on Haptics",
-      image: "assets/spintexture.webp", imageAlt: "SpinTexture handheld prototype with a VR tracker", imageCredit: "Source: research presentation by Donghyeon Kim.",
+      image: "assets/spintexture.webp", imageAlt: "SpinTexture teaser illustrating virtual scanning, unidirectional and concentric slip feedback at different center distances", imageCredit: "Source: SpinTexture teaser image supplied by Donghyeon Kim.",
       description: "A haptic display that investigates how concentric and unidirectional skin-slip feedback influence the realism of virtual texture scanning.",
       summary: "SpinTexture varies finger contact position relative to a rotating textured disk while synchronizing disk speed to scanning motion. The studies found comparable scanning realism across the tested center distances, motivating compact fingertip-sized rotational displays.",
       doi: "10.1109/TOH.2025.3623645"
@@ -69,10 +70,25 @@ window.SITE = {
       title: "Investigating and Predicting Impacts of Thermal Feedback on Human Sensation and Emotion",
       authors: ["Chungman Lim", "Su-Yeon Kang", "Donghyeon Kim", "Hasti Seifi", "Gunhyuk Park"],
       venue: "IEEE World Haptics Conference (WHC)",
-      image: "", imageAlt: "Thermal sensation and emotion research thumbnail",
+      image: "assets/thermal-emotion.webp", imageAlt: "Train and test results predicting arousal, valence and sensation intensity from thermal feedback", imageCredit: "Source: research figure supplied by Donghyeon Kim.",
       description: "A study investigating thermal feedback parameters and their relationships with human sensations and emotional responses.",
       summary: "The work examines thermal patterns across different body sites, considering changes in temperature amplitude and rate in relation to sensory and affective responses.",
       doi: "10.1109/WHC64065.2025.11123361"
+    }
+  ],
+  patents: [
+    {
+      title: "Methods and Devices for Controlling Haptic Devices",
+      inventors: ["Donghyeon Kim", "Gunhyuk Park"],
+      registrations: [{ label: "Korean Patent · Registration No. 10-3036056" }]
+    },
+    {
+      title: "Force and Complex Vibration Rendering System Using a Force Feedback Device and a Wideband Resonance Actuator and Method for Providing Force and Complex Vibration Using the System",
+      inventors: ["Gunhyuk Park", "Gyeongdeok Kim", "Donghyeon Kim", "Bongsoo Kim", "Sungho Kim"],
+      registrations: [
+        { label: "Korean Patent KR102885148B1 · Granted Nov. 12, 2025", url: "https://patents.google.com/patent/KR102885148B1/en" },
+        { label: "U.S. Patent US12809463B2 · Granted Nov. 24, 2026", url: "https://patentsgazette.uspto.gov/week47/OG/html/1552-4/US12809463-20261124.html" }
+      ]
     }
   ],
   news: [
